@@ -1,0 +1,9 @@
+{
+  "name": "demo-auth-service",
+  "version": "1.0.0",
+  "description": "Sample Node.js project for the AgentShield AI MVP Acceptance Scenario",
+  "main": "src/auth.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
